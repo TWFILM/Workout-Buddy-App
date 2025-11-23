@@ -35,7 +35,7 @@ To get a local copy up and running, follow these steps.
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/TWFILM/Workout-Buddy-App.git](https://github.com/TWFILM/Workout-Buddy-App.git)
+   git clone https://github.com/TWFILM/Workout-Buddy-App.git
    cd Workout-Buddy-App
 2. **Setup Backend (Server)**
    ```bash
